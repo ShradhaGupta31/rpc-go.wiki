@@ -100,6 +100,7 @@ sequenceDiagram
 - [ ] Optionally support user-provided CA file roots.
 - [ ] Update `VerifyFullChain` to use combined trust pool.
 - [ ] Keep `VerifyLeafCertificate` and `VerifyROMODCACertificate` as supplemental checks.
+- [ ] Add CLI/config/env input for enterprise CA bundle (--amt-ca-file, AMT_CA_FILE) and thread into TLS validation path
 - [ ] Keep skip flags functional as explicit insecure override.
 
 ### 5.3 Tests
