@@ -1,4 +1,7 @@
 ## 1. Issue Explanation
+
+Issue Link: https://github.com/device-management-toolkit/rpc-go/issues/1083
+
 For AMT 19+ activation, users often rely on `--skip-amt-cert-check` to get through TLS setup. This bypasses ODCA certificate verification logic that should be enforced in normal secure flows.
 
 This is needed beacause the Intel AMT ODCA certificate is used as an Intel AMT TLS Server certificate for mutual TLS provisioning, assuring that the configuration software is communicating with authentic Intel AMT firmware.
